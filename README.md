@@ -2,7 +2,7 @@
 
 🌱 Beginner Web & Mobile Developer  
 
-I’m currently learning how to build **web and mobile applications**.  
+I’m currently learning how to build **web-based and mobile applications**.  
 Right now, I’m focusing on **PHP, Laravel, and Flutter** at a beginner level.
 
 ---
